@@ -86,7 +86,7 @@ footer{border-top:1px solid var(--line);padding:34px 0;text-align:center;color:v
 </head>
 <body>
 <div class="grain"></div>
-<nav><div class="wrap"><span>Tezgah.co</span><div class="links"><a href="#reel">İş</a><a href="#film">Film</a><a href="#hizmetler">Hizmetler</a><a href="#paketler">Paketler</a><a href="#iletisim">İletişim</a></div></div></nav>
+<nav><div class="wrap"><span>Tezgah.co</span><div class="links"><a href="#reel">İş</a><a href="#hizmetler">Hizmetler</a><a href="#paketler">Paketler</a><a href="#iletisim">İletişim</a></div></div></nav>
 
 <header class="hero" id="hero">
 <video class="vbg" id="vbg" muted loop playsinline preload="metadata" aria-hidden="true" hidden></video>
@@ -127,14 +127,6 @@ footer{border-top:1px solid var(--line);padding:34px 0;text-align:center;color:v
 </div></div>
 </div></section>
 
-<section id="film"><div class="wrap">
-<h2>Tanıtım filmi</h2>
-<div class="vf">
-<video id="film-v" controls playsinline preload="metadata" hidden></video>
-<div class="ph" id="film-ph"><svg viewBox="0 0 72 72" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="36" cy="36" r="33"/><path d="M29 23l22 13-22 13z"/></svg><p>Video akışı için ayrılan alan</p><small>Tanıtım filmi yakında burada oynayacak</small></div>
-</div>
-</div></section>
-
 <section id="hizmetler"><div class="wrap">
 <h2>Neler yapıyoruz</h2>
 <ul class="rows">
@@ -167,16 +159,15 @@ footer{border-top:1px solid var(--line);padding:34px 0;text-align:center;color:v
 <section id="iletisim" class="contact"><div class="wrap">
 <h2>Projenizi anlatın</h2>
 <p>Birkaç cümle yeterli. Size aynı gün içinde dönüp ücretsiz teklif hazırlarız.</p>
-<a class="btn" href="https://wa.me/905362708729">WhatsApp'tan yazın</a><a class="btn" href="https://instagram.com/tezgah.co">Instagram</a>
+<a class="btn" href="https://wa.me/905362708729">WhatsApp'tan yazın</a><a class="btn" href="https://www.instagram.com/tezgah.coo/">Instagram</a>
 </div></section>
 <footer>© Tezgah.co</footer>
 
 <script>
 (function(){
-var VIDEO_HERO="",VIDEO_FILM="/_blob/cf83e6f8b4b7d41e6027f4e56cf13342";
+var VIDEO_HERO="";
 var calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 if(VIDEO_HERO){var hv=document.getElementById('vbg');hv.src=VIDEO_HERO;hv.hidden=false;if(!calm){hv.autoplay=true;var pr=hv.play();if(pr&&pr.catch)pr.catch(function(){})}}
-if(VIDEO_FILM){var fv=document.getElementById('film-v');fv.src=VIDEO_FILM;fv.hidden=false;document.getElementById('film-ph').hidden=true}
 var h1=document.getElementById('h1');
 h1.innerHTML=h1.textContent.split(' ').map(function(w,i){return '<span style="--i:'+i+'">'+w+'</span>'}).join(' ');
 var m=document.getElementById('mq'),t='Web tasarım <span>✦</span> Katalog <span>✦</span> Alan adı <span>✦</span> Bakım <span>✦</span> Vitrin <span>✦</span> Marka <span>✦</span> ';
